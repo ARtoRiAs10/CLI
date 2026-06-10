@@ -1,0 +1,26 @@
+[project]
+name = "devkit-cli"
+version = "0.1.0"
+description = "Scaffold, lint and AI-assist your projects."
+authors = [{name = "Your Name", email = "you@example.com"}]
+requires-python = ">=3.9"
+
+[project.scripts]
+devkit = "devkit_cli.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "black",
+    "httpx",
+    "jinja2",
+    "typer[all]"
+]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+pyproject.toml
+src/devkit_cli/__init__.py
+src/devkit_cli/__main__.py
+src/devkit_cli/ai_assistant.py
+src/devkit_cli/cli.py
+src/devkit_cli/lint.py
+src/devkit_cli/scaffolder.py
+src/devkit_cli.egg-info/PKG-INFO
+src/devkit_cli.egg-info/SOURCES.txt
+src/devkit_cli.egg-info/dependency_links.txt
+src/devkit_cli.egg-info/entry_points.txt
+src/devkit_cli.egg-info/requires.txt
+src/devkit_cli.egg-info/top_level.txt
+tests/test_cli.py

@@ -1,0 +1,8 @@
+
+[dev]
+pytest
+ruff
+black
+httpx
+jinja2
+typer[all]
